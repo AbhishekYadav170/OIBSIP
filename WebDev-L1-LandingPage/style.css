@@ -374,7 +374,7 @@ textarea {
 .about-card:hover {
     transform: translateY(-7px);
     border-color: #c9c5ff;
-    box-shadow: 0 15px 35px rgba(35, 42, 70, 0.08);
+    box-shadow: 0 15px 35px rgba(35, 42, 70, 0.14);
 }
 
 .icon {
