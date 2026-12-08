@@ -185,7 +185,7 @@ body {
     gap: 12px;
     padding: 18px 15px;
     border: 1px solid #e2e8f0;
-    border-radius: 12px;
+    border-radius: 10px;
     background: #f8fafc;
     transition: 0.4s;
 }
