@@ -367,7 +367,7 @@ textarea {
     background: #f8fafc;
     border: 1px solid #e5e7eb;
     border-radius: 14px;
-    transition: 0.3s ease;
+    transition: 0.2s ease;
 }
 
 .about-card:hover {
