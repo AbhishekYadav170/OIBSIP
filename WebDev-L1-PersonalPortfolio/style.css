@@ -106,7 +106,7 @@ section {
     font-size: 14px;
     font-weight: 601;
 
-    transition: 0.2s ease;
+    transition: 0.3s ease;
 }
 
 .nav-links a:hover {
@@ -147,7 +147,7 @@ section {
     font-size: 14px;
     font-weight: 700;
 
-    transition: 0.2s ease;
+    transition: 0.3s ease;
 
     white-space: nowrap;
 }
