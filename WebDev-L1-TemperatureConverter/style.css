@@ -100,7 +100,7 @@ body {
     font-size: 16px;
     outline: none;
     background: #ffffff;
-    transition: 0.5s;
+    transition: 0.3s;
 }
 
 .form-group input:focus,
@@ -124,7 +124,7 @@ body {
     font-size: 16px;
     font-weight: 600;
     cursor: pointer;
-    transition: 0.4s;
+    transition: 0.3s;
 }
 
 #convertBtn:hover {
@@ -185,7 +185,7 @@ body {
     border: 1px solid #e2e8f0;
     border-radius: 10px;
     background: #f8fafc;
-    transition: 0.4s;
+    transition: 0.3s;
 }
 
 .result-box:hover {
