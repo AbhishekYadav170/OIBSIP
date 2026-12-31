@@ -566,7 +566,7 @@ textarea {
     font-size: clamp(32px, 5vw, 48px);
     line-height: 1.15;
     letter-spacing: -1.5px;
-    margin-bottom: 15px;
+    margin-bottom: 16px;
 }
 
 .cta p {
